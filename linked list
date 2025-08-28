@@ -1,0 +1,45 @@
+import java.util.Scanner;
+class Node{
+    int data;
+    Node next;
+    Node(int ele){
+        this.data = ele;
+        this.next = null;
+    }
+}
+class Linkedlist{
+    Node head = null, tail = null;
+     void insert(int ele)
+    {
+        Node nw = new Node(ele);
+        nw.next = head;
+        head = nw;
+            
+        }
+       void display()
+    {
+        Node temp = head;
+        while(temp!=null){
+            System.out.print(temp.data + " ");
+            temp=temp.next;
+            
+        }
+        
+        
+    }
+}
+public class Main{
+    public static void main(String[]args){
+        Scanner sc = new Scanner(System.in);
+      int n = sc.nextInt();
+        int ele;
+        Linkedlist ll = new Linkedlist();
+        for(int i =0; i<n; i++)
+          {
+            ele = sc.nextInt();
+            ll.insert(ele);   
+          }
+      ll.display();
+        
+    }
+}
